@@ -341,3 +341,5 @@ ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; 
 .invite-guest-name { margin: -6px 0 2px; font-size: 1.7rem; font-weight: 800; color: var(--teal-dark); line-height: 1.25; }
 .invite-guest-role { margin: 0; font-size: 1.05rem; color: #5a4a2a; }
 @media (max-width: 640px) { .invite-guest-name { font-size: 1.15rem; } }
+.invite-perform { margin: 16px 0 0; padding: 14px 16px; text-align: center; background: #fff; border: 1.5px dashed var(--gold); border-radius: 14px; }
+.invite-perform p { margin: 0 0 10px; color: #5a4a2a; }

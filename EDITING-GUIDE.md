@@ -27,6 +27,8 @@ done in the web browser on github.com.
    leave every `<...>` tag exactly where it is. For example, change:
    - `Pongal 2027` → `Pongal 2028`
    - the date, venue (if it changes), programme list, and ticket prices
+   - The "Perform at Pongal" button: its link is the cultural entry form. Next year, replace the address
+     in `href="https://docs.google.com/forms/d/.../viewform"` with the new form's address (or keep the same form).
    - The Chief Guest box: change the name and the title. To remove it, delete the whole block
      that starts `<div class="invite-guest">` and ends at its closing `</div>`.
    - The four coloured price boxes: change the number inside each `<strong>...</strong>`
